@@ -53,42 +53,48 @@ cd TradeOpportunityAPI
 Create virtual environment:
 python -m venv venv
 
-Activate environment:
+# Activate environment:
 
-Windows
+# Windows
 venv\Scripts\activate
 Install dependencies:
 pip install -r requirements.txt
 
-Running the API
+# Running the API
 Start the server:
 uvicorn app.main:app --reload
-
+ 
 API documentation:
 http://127.0.0.1:8000/docs
 
-API Endpoint
+# API Endpoint
 
 Analyze Trade Opportunities
+
 GET /analyze/{sector}
+
 Example:
+
 /analyze/technology
 Header required:
 x-api-key: test123
 
 Example Response
+
 {
   "sector": "technology",
   "report": "## Market Analysis...",
   "session_requests": 2
 }
 
-Security Features
+# Security Features
+
 API Key authentication
 Rate limiting
 Session tracking
 
-Future Improvements
+# Future Improvements
+
 Real-time trade data integration
 Database logging
 Caching
@@ -96,4 +102,5 @@ Multi-user authentication
 Production deployment
 
 Author
+
 Built as part of a backend engineering assignment.
